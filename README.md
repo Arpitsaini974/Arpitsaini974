@@ -1,54 +1,58 @@
-# 👋 Hi, I'm Arpit Saini
 
-<h2 align="center">🚀 AI + Full Stack Developer</h2>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Full+Stack+Web+Developer;Building+Modern+Web+Applications;Exploring+AI+Technologies;Always+Learning+%26+Building" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Building+Modern+Web+Experiences;Full+Stack+Web+Developer;Exploring+AI+%26+Intelligent+Solutions;Turning+Ideas+Into+Real+Products](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=22\&duration=2500\&pause=900\&color=38BDF8\&center=true\&vCenter=true\&width=750\&lines=Building+Modern+Web+Experiences;Full+Stack+Web+Developer;Exploring+AI+%26+Intelligent+Solutions;Turning+Ideas+Into+Real+Products)" />
+\</p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Full%20Stack-Developer-007BFF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AI-Enthusiast-00BFFF?style=for-the-badge" />
-</p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/Arpitsaini974](https://github.com/Arpitsaini974)">\<img src="[https://img.shields.io/badge/GitHub-Arpitsaini974-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8](https://img.shields.io/badge/GitHub-Arpitsaini974-0D1117?style=for-the-badge\&logo=github\&logoColor=38BDF8)"/>\</a>
+&#x20; \<img src="[https://img.shields.io/badge/Focus-Full%20Stack%20Development-0D1117?style=for-the-badge&logo=code&logoColor=38BDF8](https://img.shields.io/badge/Focus-Full%20Stack%20Development-0D1117?style=for-the-badge\&logo=code\&logoColor=38BDF8)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Interest-Artificial%20Intelligence-0D1117?style=for-the-badge&logo=openai&logoColor=38BDF8](https://img.shields.io/badge/Interest-Artificial%20Intelligence-0D1117?style=for-the-badge\&logo=openai\&logoColor=38BDF8)"/>
+\</p>
 
 ---
 
-## 👨‍💻 About Me
+## ◈ ABOUT ME
+
+I'm **Arpit Saini**, a B.Tech student passionate about software development, modern web technologies, and AI-powered applications.
+
+I enjoy transforming ideas into functional digital products, exploring new technologies, and continuously improving my development skills.
 
 - 🎓 B.Tech Student
 - 💻 Full Stack Web Development
 - 🤖 Exploring AI-powered applications
 - 🚀 Building practical projects
-- 🌱 Always learning new technologies
+- 🌱 Learning, experimenting and growing every day
 
-## 🛠️ My Tech Stack
+## ◈ TECHNICAL SKILLS
 
-![HTML](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5)
-![CSS](https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3)
-![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript)
-![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript)
-![React](https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js)
-![Node.js](https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=node.js)
-![Firebase](https://img.shields.io/badge/Firebase-000000?style=for-the-badge&logo=firebase)
-![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git)
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,mongodb,firebase,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,mongodb,firebase,git,github,vscode\&theme=dark)" /> \</p>
 
-## 📊 GitHub Statistics
+## ◈ FEATURED PROJECTS
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Arpitsaini974&show_icons=true&theme=tokyonight&hide_border=true)
+| Project                                                                     | Description                |
+| --------------------------------------------------------------------------- | -------------------------- |
+| [ShopVerse](https://github.com/Arpitsaini974/ShopVerse)                     | E-commerce project         |
+| [School Landing Page](https://github.com/Arpitsaini974/School-Landing-page) | School website interface   |
+| [My Portfolio](https://github.com/Arpitsaini974/my-portfolio1)              | Personal portfolio project |
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Arpitsaini974&layout=compact&theme=tokyonight&hide_border=true)
+## ◈ GITHUB ANALYTICS
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Arpitsaini974&theme=tokyonight&hide_border=true)
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Arpitsaini974&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0](https://github-readme-stats.vercel.app/api?username=Arpitsaini974\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=050816\&title_color=38BDF8\&icon_color=38BDF8\&text_color=E2E8F0)"/>   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Arpitsaini974&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=38BDF8&text_color=E2E8F0](https://github-readme-stats.vercel.app/api/top-langs/?username=Arpitsaini974\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=050816\&title_color=38BDF8\&text_color=E2E8F0)"/> \</p>
 
-## 🌐 Connect With Me
+\<p align="center">   \<img width="75%" src="[https://streak-stats.demolab.com?user=Arpitsaini974&theme=tokyonight&hide_border=true&background=050816&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8](https://streak-stats.demolab.com?user=Arpitsaini974\&theme=tokyonight\&hide_border=true\&background=050816\&ring=38BDF8\&fire=38BDF8\&currStreakLabel=38BDF8)"/> \</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-007BFF?style=for-the-badge&logo=github)](https://github.com/Arpitsaini974)
+## ◈ CONTRIBUTION GRAPH
 
----
 
-<p align="center">💙 Code • Learn • Build • Repeat</p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:007BFF&height=100&section=footer" />
-</p>
+## ◈ LET'S CONNECT
+
+\<p align="center">
+&#x20; \<a href="[https://github.com/Arpitsaini974](https://github.com/Arpitsaini974)">\<img src="[https://img.shields.io/badge/GitHub-Profile-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8](https://img.shields.io/badge/GitHub-Profile-0D1117?style=for-the-badge\&logo=github\&logoColor=38BDF8)"/>\</a>
+\</p>
+
+\<p align="center">
+&#x20; \<i>"Great software is built one idea, one line, and one improvement at a time."\</i>
+\</p>
+
